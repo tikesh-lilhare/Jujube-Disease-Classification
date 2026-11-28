@@ -1,0 +1,11 @@
+                precision    recall  f1-score   support
+
+   Anthracnose       0.68      0.86      0.76        37
+       Healthy       0.94      0.97      0.95        31
+ Insect Damage       0.81      0.61      0.69        28
+Powdery Mildew       0.67      0.50      0.57        12
+   Yellow Leaf       0.86      0.84      0.85        45
+
+      accuracy                           0.80       153
+     macro avg       0.79      0.76      0.77       153
+  weighted avg       0.81      0.80      0.80       153

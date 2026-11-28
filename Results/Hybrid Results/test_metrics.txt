@@ -1,0 +1,6 @@
+Accuracy: 0.8039
+Precision: 0.7916
+Recall: 0.7568
+Macro F1: 0.7667
+Balanced Accuracy: 0.7568
+Inference time/image: 0.045665
